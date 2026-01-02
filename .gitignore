@@ -1,0 +1,9 @@
+﻿venv/
+env/
+models/
+model_dosyalari/
+llama.cpp/
+*.bin
+*.gguf
+__pycache__/
+*.pyc
