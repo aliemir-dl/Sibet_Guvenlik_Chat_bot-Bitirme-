@@ -89,6 +89,8 @@ Arka planda kullanılacak Llama-3 (veya Mistral) modelini Ollama üzerinden çek
 Bash
 ollama pull llama3
 
+"Projeyi çalıştırmak için 'models' klasörüne Llama-3 modelini (GGUF) indirip koymanız ve 'pip install -r requirements.txt' komutunu çalıştırmanız gerekmektedir."
+
 
 ⚙️ Veri Tabanı Kurulumu (Kritik Adım)
 Uygulamayı başlatmadan önce, NVD (Ulusal Zafiyet Veritabanı) verilerinin indirilip vektör veritabanına işlenmesi gerekmektedir. Bu işlem internet hızına bağlı olarak 5-10 dakika sürebilir.
