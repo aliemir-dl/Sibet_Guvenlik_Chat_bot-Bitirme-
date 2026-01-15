@@ -1,5 +1,4 @@
-🛡️ AI Security Assistant (CyberGuard)
-TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projeleri Destekleme Programı kapsamında geliştirilmiştir.
+
 
 📖 Proje HakkındaAI Security Assistant, yazılım geliştirme süreçlerinde ortaya çıkan güvenlik açıklarını ve gereksinimlerini analiz eden, bunları OWASP, NIST ve ISO 27001 gibi uluslararası standartlarla eşleştiren ve geliştiricilere eyleme geçirilebilir çözüm planları sunan yerel tabanlı (on-premise) bir yapay zeka sistemidir.
 
